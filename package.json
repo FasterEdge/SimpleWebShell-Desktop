@@ -20,7 +20,7 @@
     "tauri": "tauri"
   },
   "dependencies": {
-    "@tauri-apps/api": "^2.0.0",
+    "@tauri-apps/api": "^2.13.0",
     "vue": "^3.5.45"
   },
   "devDependencies": {
